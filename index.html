@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>آلة حاسبة</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="box">
+        <p class="title">آلة حاسبة بلغة JAVASCRIPT</p>
+        <input type="text" id="screen" value="0" readonly>
+
+        <table>
+            <tr>
+                <td><button class="red" onclick="clearAll()">C</button></td>
+                <td><button class="red" onclick="del()">⌫</button></td>
+                <td><button class="op" onclick="add('%')">%</button></td>
+                <td><button class="op" onclick="add('/')">÷</button></td>
+            </tr>
+            <tr>
+                <td><button onclick="add('7')">7</button></td>
+                <td><button onclick="add('8')">8</button></td>
+                <td><button onclick="add('9')">9</button></td>
+                <td><button class="op" onclick="add('*')">×</button></td>
+            </tr>
+            <tr>
+                <td><button onclick="add('4')">4</button></td>
+                <td><button onclick="add('5')">5</button></td>
+                <td><button onclick="add('6')">6</button></td>
+                <td><button class="op" onclick="add('-')">−</button></td>
+            </tr>
+            <tr>
+                <td><button onclick="add('1')">1</button></td>
+                <td><button onclick="add('2')">2</button></td>
+                <td><button onclick="add('3')">3</button></td>
+                <td><button class="op" onclick="add('+')">+</button></td>
+            </tr>
+            <tr>
+                <td colspan="2"><button onclick="add('0')">0</button></td>
+                <td><button onclick="add('.')">.</button></td>
+                <td><button class="eq" onclick="calc()">=</button></td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="note">
+        <h4>اختصارات لوحة المفاتيح</h4>
+        <p>استخدم <span>0-9</span> لإدخال الأرقام، و <span>+</span> <span>-</span> <span>*</span> <span>/</span> للعمليات الحسابية، و <span>Enter</span> أو <span>=</span> لحساب النتيجة، و <span>Escape</span> للمسح، و <span>Backspace</span> لحذف آخر رقم.</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

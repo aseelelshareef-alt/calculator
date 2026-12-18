@@ -1,0 +1,96 @@
+body {
+    background-color: #13131f;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+.box {
+    background-color: #1c1c2e;
+    width: 300px;
+    margin: 30px auto 15px auto;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.title {
+    color: #f5b700;
+    font-size: 13px;
+    margin-top: 0;
+}
+
+#screen {
+    width: 100%;
+    height: 60px;
+    background-color: #13131f;
+    color: white;
+    border: 1px solid #333;
+    border-radius: 10px;
+    font-size: 28px;
+    text-align: left;
+    padding: 10px;
+    box-sizing: border-box;
+    margin-bottom: 15px;
+    direction: ltr;
+}
+
+table {
+    width: 100%;
+    border-spacing: 8px;
+    direction: ltr;
+}
+
+button {
+    width: 100%;
+    height: 50px;
+    background-color: #252538;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+.red {
+    background-color: #3d1e26;
+    color: #ff5c5c;
+}
+
+.op {
+    background-color: #3a3022;
+    color: #f5b700;
+}
+
+.eq {
+    background-color: #f5b700;
+    color: black;
+    font-weight: bold;
+}
+
+.note {
+    background-color: #181826;
+    border: 1px solid #2c2c3e;
+    width: 500px;
+    margin: 15px auto;
+    padding: 10px 20px;
+    border-radius: 10px;
+    text-align: right;
+    font-size: 13px;
+    color: #bbb;
+}
+
+.note h4 {
+    color: #f5b700;
+    margin: 5px 0;
+}
+
+.note span {
+    background-color: #28283d;
+    padding: 2px 6px;
+    border-radius: 4px;
+    color: white;
+}
